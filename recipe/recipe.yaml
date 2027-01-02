@@ -1,5 +1,5 @@
 context:
-  version: "0.2.11"
+  version: "0.2.12"
   python_min: "3.11"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/gwexpy/gwexpy-${{ version }}.tar.gz
-  sha256: a70b7fce2d1a9f3e9697444f61cbc8111821d5eae79c7e41e50e2b18aa94a51d
+  sha256: ed2a962ada23824461a4ab9a6260313635b9803985f2add7501421754c7711ce
 
 build:
   number: 0
